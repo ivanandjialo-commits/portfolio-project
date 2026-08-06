@@ -27,62 +27,120 @@
             margin-right: 20px;
             font-weight: bold;
         }
-        .home-content{
-            display: flex;
-            margin-top: 20px;
+        #home{
+            min-height: 90vh;
+            background-image: url(https://img.magnific.com/free-vector/dark-hexagonal-background-with-gradient-color_79603-1409.jpg?semt=ais_test_b&w=740&q=80);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
         }
-        .home-img{
-            flex: 1;
+        .home-content{
+            min-height: 90vh;  /* words and image place */
+            display: flex;
+            max-width: 1200px;
+            margin: auto;
+            
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
         }
         .home-text{
-    flex: 70%;
-}
-
-.home-img{
-    flex: 1;
-}
-img{
-    width: 100px;
-    height: 100px;
-}
+            flex: 1;
+            color: white;
+        }
+        /* image */
+        .home-img{
+            flex: 1;
+            text-align: center;
+        }
+        .home-img img{
+            width: 300px;
+            height: 300px;
+            border-radius: 20px;
+        }
+        .about-text{
+            margin-top: 20px;
+            text-align: center;
+        }
+        .box{
+            width: 1000px;
+            margin: 30px auto;
+            background-color: #010748;
+            padding: 20px;
+            color: white;
+            border-radius: 20px;
+        }
+        button{
+            margin-top: 20px;
+            color: white;
+            border-radius: 20px;
+            padding: 10px;
+            width: 200px;
+            margin-right: 20px;
+        }
+        .action{
+            background: lightcoral;
+            border: 2px solid #010748;
+        }
+        .racing{
+            background-color: rgb(225, 225, 30);
+            border: 2px solid #010748;
+        }
+        .sports{
+            background-color: lightgreen;
+            border: 2px solid #010748;
+        }
+        .adventure{
+            background-color: lightblue;
+            border: 2px solid #010748;
+        }
     </style>
 </head>
 <body>
     <!-- Nav -->
-     <nav class="navbar navbar-expand-lg bg-dark">
+     <nav class="navbar navbar-expand-lg bg-dark ">
         <div class="container">
             <header>Game Website</header>
 
             <div class="nav">
-                <a href="#">Home</a>
-                <a href="#">About</a>
-                <a href="#">Games</a>
-                <a href="#">New Game</a>
-                <a href="#">Contact</a>
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#games">Games</a>
+                <a href="#new_game">New Game</a>
+                <a href="#contact">Contact</a>
             </div>
         </div>
      </nav>
 
     <!-- Home -->
-     <section class="home">
-<div class="home-content">
-
-    <div class="home-text">
-        <h1>Welcome to the Game Website</h1>
-        <p>Discover exciting games...</p>
-        <button class="btn btn-primary">Explore Games</button>
-    </div>
-
-    <div class="home-img">
-        <img src="https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/ea6330a5eaf54ff4bb1c77f85c3b1354~tplv-xv4ileqgde-resize-w:750.image" alt="">
-    </div>
-
-</div>
-    </section>
-
+     <section id="home">
+        <div class="home-content">
+            <div class="home-text">
+                <h1>Welcome to Game Website</h1>
+                <p>I want your money! Please give me money</p>
+                <button class="btn btn-outline-primary">Click Me</button>
+            </div>
+            <div class="home-img">
+                <img src="https://p3-sdbk2-media.byteimg.com/tos-cn-i-xv4ileqgde/ea6330a5eaf54ff4bb1c77f85c3b1354~tplv-xv4ileqgde-resize-w:750.image" alt="">
+            </div>
+        </div>
+     </section>
 
     <!-- About -->
-
+     <section id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h1>About Games Website</h1>
+                <p>Since 3000 years. In this websites you can find your favourite games.</p>
+            <div class="box">
+                <h3>What categories of games do we sell?</h3>
+                <button class="action">Action</button>
+                <button class="racing">Racing</button>
+                <button class="sports">Sports</button>
+                <button class="adventure">Adventure</button>
+            </div>
+        </div>
+     </section>
     <!-- GAmes -->
 
     <!-- Reviews -->
