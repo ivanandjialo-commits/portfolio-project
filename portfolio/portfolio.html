@@ -18,7 +18,7 @@
             background-size: cover;
             background-repeat: no-repeat;
             background-position: center;
-            background-attachment: fixed;
+            background-attachment: fixed; /* background img fixed*/
         }
         header{
             color: white;
@@ -34,9 +34,6 @@
         nav a:hover{
             color: red;
         }
-        html{ 
-            scroll-behavior: smooth; /*slowly scroll*/
-        }
         section{
             scroll-margin-top: 100px; /*cannot scroll the top*/
         }
@@ -44,10 +41,10 @@
             height: 100vh;
             background: linear-gradient(135deg, #0f172a, #1e3a8a); /* 135deg ：gradient direction 左上 → 右下*/
             justify-content: center;
-            align-items: center;
+            align-items: center; /* img center*/
             text-align: center;
             display: flex;
-            flex-direction: column;
+            flex-direction: column; /* content top to bottom*/
         }
         .hero h2{
             color: white;
@@ -60,21 +57,21 @@
             font-size: large;
         }
         .img-fluid{
-            width: 200px;
-            height: 200px;
+            width: 220px;
+            height: 220px;
             border-radius: 50%;
             border: 1px solid white;
         }
         .about {
             background-color:white;
             max-width: 900px;
-            margin: 80px auto;
+            margin: 80px auto; /* 80px is top*/
             text-align: center;
             padding: 50px;
             border-radius: 20px;
         }
         .about p{
-            line-height: 1.8;
+            line-height: 1.8; /* line distance*/
             margin-top: 20px;
         }
         .about a{
@@ -86,14 +83,14 @@
         }
         .hobbies{
             text-align: center;
-            padding: 80px;
+            padding: 80px; /* no background color can't see*/
             /* background-color: aqua; */
         }
         .cards{
             display: flex;
             gap: 20px;
-            justify-content: center;
-            flex-wrap: nowrap;
+            justify-content: center; /* cards center*/
+            flex-wrap: nowrap; 
             border-radius: 20px;
             margin-top: 30px;
         }
@@ -107,9 +104,9 @@
         .card img{
             width: 85%;
             height: 190px;
-            object-fit: cover;
-            display: block;
-            margin: -25px auto 0;
+            object-fit: cover; /* img not deform（变形）*/
+            /* display: block; */
+            margin: -25px auto 0; /* move image up*/
         }
         .card-content{
             padding: 20px;
@@ -123,7 +120,7 @@
         }
         .skills{
             text-align: center;
-            padding: 80px 40px;
+            padding: 80px;
             /* background-color: lightgray; */
         }
         .skills h2{
@@ -131,10 +128,9 @@
             margin-bottom: 25px;
         }
         .skill{
-            display: flex;
-            gap: 25px;
+            display: flex; 
+            gap: 25px; /* distancing*/
             justify-content: center;
-            flex-wrap: wrap;
         }
         .skill button{
             border: none;
@@ -172,8 +168,7 @@
             border-radius: 15px;
         }
         label{
-            display: block;
-            margin-top: 15px;
+            display: block; /* avoid same line the input*/
             margin-bottom: 5px;
             font-weight: bold;
         }
@@ -196,7 +191,7 @@
     </style>
 </head>
 <body>
-     <nav class="navbar navbar-expand-lg bg-dark fixed-top">
+     <nav class="navbar  bg-dark fixed-top">
         <div class="container">
             <header>My Portfolio</header>
 
@@ -222,7 +217,7 @@
     <section id="about">
         <div class="about">
             <h1>About ME</h1>
-            <p>Hi, My name is Ivan. I am <strong>Forward College Student</strong>. And then, I really like to play sports and do exercise. My favourite food is Korean Bbq,
+            <p>Hi, My name is Ivan. I am <strong>Forward College Student</strong>. I'm 18 years old.  And then, I really like to play sports and do exercise. My favourite food is Korean Bbq,
                 Mcdonald's and Watermelon.
             </p>
             <a href="#" class="btn btn-info fa fa-instagram"> Instagram</a>
@@ -257,7 +252,7 @@
                     </div>
                 </div>
                 <div class="card">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyv_zTbjRxYkoKSnNX9BfMpZeExu39T4etCGHrnkgr3UQFWoPfoLuw2ik&s=10" alt="">
+                    <img src="https://images.genius.com/f0789a0a12ae18620638458fa2bd4530.1000x1000x1.png" alt="">
                     <div class="card-content">
                         <h3>Listen Song</h3>
                         <p>I will listen song to do my work.</p>
